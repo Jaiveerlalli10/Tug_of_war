@@ -5,6 +5,8 @@ Modular digital hardware implementation in **SystemVerilog** targeting a **Cyclo
 Rather than driving the entire system from a single monolithic state machine, the design separates input conditioning, per-position playfield state, win/score tracking, pseudo-random generation, and arithmetic evaluation into distinct, unit-tested hardware blocks.
 
 ---
+# DEMO LINK
+https://youtube.com/shorts/SS0OqZG3GpY?feature=share 
 
 ## Core Features
 
